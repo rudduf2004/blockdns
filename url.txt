@@ -1,0 +1,14 @@
+youtube.com
+www.youtube.com
+youtubei.googleapis.com
+youtube.googleapis.com
+www.youtube-nocookie.com
+m.youtube.com
+ytimg.com
+s.ytimg.com
+ytimg.l.google.com
+youtube.l.google.com
+i.google.com
+googlevideo.com
+youtu.be
+yt.be
